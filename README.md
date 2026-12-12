@@ -9,6 +9,32 @@
 - 💬 Ask me about ... Python programming, Web Development, SQL, and beginner-friendly coding concepts.
 - 🎯 My goal is ... To become a skilled Python Developer and build real-world software solutions.
 
+## 💻 Tech Stack
+
+### 👩‍💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css&perline=5" />
+</p>
+
+### 🌐 Frameworks & Libraries
+<p>
+  <img src="https://skillicons.dev/icons?i=django,flutter&perline=5" />
+</p>
+
+### 🗄️ Database & Data Analysis
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github&perline=5" />
+</p>
+
+### 📊 Other Technologies
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/IoT-Orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%2FML-Purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
 ## 🚀 My Projects
 
 - 🎒 **Smart Luggage Tracking System** – IoT-based project.
@@ -36,6 +62,18 @@ May 2026 – July 2026
 
 - Participated in 2 college hackathons.
 
-## 📫 Connect With Me
+## 🌐 Connect With Me
 
-- GitHub: https://github.com/bhulakshmidevarakonda-23
+<p align="left">
+  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/bhulakshmi-devarakonda)">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/bhulakshmidevarakonda-23">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="bhulakshmidevarakonda821@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+✨ Let's connect, collaborate, and grow together!
