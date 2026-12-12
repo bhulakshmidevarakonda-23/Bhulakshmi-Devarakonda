@@ -1,3 +1,18 @@
+## 👋 Hey Tech Enthusiasts!
+
+<h1 align="center">Hey Everyone! I'm Bhulakshmi Devarakonda 👩‍💻</h1>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+  <br>
+  <strong>Aspiring Python Developer | B.Tech IT Student</strong>
+</p>
+
+<p align="center">
+  Welcome to my GitHub profile! ✨
+  <br>
+  Exploring technology, building projects, and learning something new every day. 🚀
+</p>
 ## 👩‍💻 About Me
 
 - 🎓 I’m currently pursuing ... B.Tech in Information Technology (2024–2028).
