@@ -1,18 +1,6 @@
 ## 👋 Hey Tech Enthusiasts!
 
-<h1 align="left">Bhulakshmi Devarakonda 👩‍💻</h1>
-
-<h3 align="left">B.Tech IT Student | Aspiring Software Developer</h3>
-
-<p align="left">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" />
-</p>
-
-<p align="left">
-  <strong>THE CODE. THE LOGIC. THE VISION.</strong>
-  <br>
-  Exploring technology, building projects, and turning ideas into practical solutions. 🚀
-</p>
+# I'm Bhulakshmi Devarakonda 👋
 
 ---
 
